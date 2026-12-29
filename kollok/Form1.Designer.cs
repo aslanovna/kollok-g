@@ -142,6 +142,7 @@
             this.dgvPoints.Name = "dgvPoints";
             this.dgvPoints.Size = new System.Drawing.Size(240, 150);
             this.dgvPoints.TabIndex = 1;
+            this.dgvPoints.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvPoints_CellContentClick);
             // 
             // dgvScooters
             // 
