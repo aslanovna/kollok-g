@@ -73,6 +73,7 @@
             this.btnSave.Name = "btnSave";
             this.btnSave.Size = new System.Drawing.Size(70, 22);
             this.btnSave.Text = "Сохранить";
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
             // btnLoad
             // 
@@ -82,6 +83,7 @@
             this.btnLoad.Name = "btnLoad";
             this.btnLoad.Size = new System.Drawing.Size(65, 22);
             this.btnLoad.Text = "Загрузить";
+            this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click);
             // 
             // toolStripSeparator1
             // 
@@ -93,6 +95,7 @@
             this.toolStripLabel1.Name = "toolStripLabel1";
             this.toolStripLabel1.Size = new System.Drawing.Size(39, 22);
             this.toolStripLabel1.Text = "Заряд";
+            this.toolStripLabel1.Click += new System.EventHandler(this.toolStripLabel1_Click);
             // 
             // txtCharge
             // 
@@ -100,6 +103,7 @@
             this.txtCharge.Name = "txtCharge";
             this.txtCharge.Size = new System.Drawing.Size(100, 25);
             this.txtCharge.Text = "75%";
+            this.txtCharge.Click += new System.EventHandler(this.txtCharge_Click);
             // 
             // btnQuery1
             // 
@@ -109,6 +113,7 @@
             this.btnQuery1.Name = "btnQuery1";
             this.btnQuery1.Size = new System.Drawing.Size(126, 22);
             this.btnQuery1.Text = "Запрос 1 (По заряду)";
+            this.btnQuery1.Click += new System.EventHandler(this.btnQuery1_Click);
             // 
             // btnQuerty2
             // 
@@ -118,6 +123,7 @@
             this.btnQuerty2.Name = "btnQuerty2";
             this.btnQuerty2.Size = new System.Drawing.Size(127, 22);
             this.btnQuerty2.Text = "Запрос 2 (По кол-ву)";
+            this.btnQuerty2.Click += new System.EventHandler(this.btnQuerty2_Click);
             // 
             // btnQuery3
             // 
@@ -127,6 +133,7 @@
             this.btnQuery3.Name = "btnQuery3";
             this.btnQuery3.Size = new System.Drawing.Size(124, 22);
             this.btnQuery3.Text = "Запрос 3 (По типам)";
+            this.btnQuery3.Click += new System.EventHandler(this.btnQuery3_Click);
             // 
             // dgvPoints
             // 
@@ -143,6 +150,7 @@
             this.dgvScooters.Name = "dgvScooters";
             this.dgvScooters.Size = new System.Drawing.Size(240, 150);
             this.dgvScooters.TabIndex = 2;
+            this.dgvScooters.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScooters_CellContentClick);
             // 
             // dgvResult
             // 
@@ -151,6 +159,7 @@
             this.dgvResult.Name = "dgvResult";
             this.dgvResult.Size = new System.Drawing.Size(725, 226);
             this.dgvResult.TabIndex = 3;
+            this.dgvResult.SelectionChanged += new System.EventHandler(this.dgvResult_SelectionChanged);
             // 
             // btnUpgrade
             // 
